@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tercer Domingo de Adviento — 13 de diciembre de 2026 — St. John the Evangelist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1e3a5f;--gold:#b5800a;--cream:#faf8f3;--tx:#2b2b2b;--mut:#6b6355;--sc:#1e3a5f;--h1c:#5b2c83;--h2c:#1e3a5f}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--tx);font-family:'Source Sans 3',Arial,sans-serif;font-size:17px;line-height:1.55;overflow-x:hidden}
+.bar{position:sticky;top:0;z-index:10;background:var(--navy);padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:8px 12px;flex-wrap:wrap}
+.bar a{color:#fff;text-decoration:none;font-weight:600;font-size:15px}
+.bar a.give{background:var(--gold);color:#fff;border-radius:999px;padding:5px 12px;font-size:14px;white-space:nowrap}
+main{max-width:760px;margin:0 auto;padding:18px 16px 48px}
+/* masthead: a colored band (Dec 10, 2026); its two colors are the week's first two palette colors */
+.hd{text-align:center;color:#fff;background:linear-gradient(135deg,var(--h1c),var(--h2c));border-radius:18px;padding:20px 16px 18px;margin:4px 0 6px;box-shadow:0 6px 18px rgba(30,58,95,.18)}
+.pn{font-weight:700;margin:2px 0;font-size:16px;color:#fff}
+.ad{color:rgba(255,255,255,.85);margin:0 0 10px;font-size:13px}
+h1{font-family:'Playfair Display',Georgia,serif;color:#fff;font-size:30px;line-height:1.2;margin:6px 0 6px}
+.dt{display:inline-block;background:rgba(255,255,255,.18);color:#ffe7b0;font-weight:700;margin:2px 0 12px;font-size:16px;padding:3px 14px;border-radius:999px}
+.vs{font-style:italic;color:#fff;margin:0 0 4px;font-size:18px}
+.vr{font-style:italic;color:rgba(255,255,255,.85);font-size:13px;margin:0}
+/* sections: each heading in its own color (--sc comes from the c0..c5 classes) */
+section{margin:26px 0 0}
+h2{font-family:'Playfair Display',Georgia,serif;color:#fff;background:var(--sc);font-size:22px;line-height:1.25;border-radius:12px;padding:9px 16px;margin:0 0 12px}
+h3{color:var(--sc);font-size:17.5px;line-height:1.3;margin:0 0 6px}
+p{margin:0 0 12px}
+p.credit{font-style:italic;color:var(--mut);font-size:13.5px}
+strong{color:var(--navy)}
+.card{background:#fff;border-left:6px solid var(--sc);border-radius:12px;padding:14px 16px 2px;margin:0 0 12px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.card strong{color:var(--sc)}
+ul.mass{list-style:none;margin:0;padding:0;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);border-left:6px solid var(--sc)}
+ul.mass li{padding:8px 14px;border-bottom:1px solid #eee6d8}
+ul.mass li:last-child{border-bottom:none}
+ul.mass li:nth-child(odd){background:#f6f2ff;background:color-mix(in srgb,var(--sc) 7%,#fff)}
+ul.mass strong{color:var(--sc)}
+p.go{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+p.go a{display:inline-block;background:var(--sc);color:#fff;text-decoration:none;font-weight:600;font-size:14.5px;line-height:1.25;padding:7px 14px;border-radius:999px}
+p.go a:hover,p.go a:focus{background:var(--gold)}
+/* thank-you photos (Dec 10, 2026) */
+.ph-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.ph{margin:0;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.08);border-top:6px solid var(--pc)}
+.ph img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#eee}
+.ph figcaption{padding:12px 14px 2px}
+.ph h3{color:var(--pc)}
+.ph a{color:var(--pc);font-weight:600}
+/* crossword (Dec 10, 2026): squares are inputs, so it works with a phone keyboard */
+.xw{background:#fff;border-radius:14px;padding:14px;box-shadow:0 3px 12px rgba(0,0,0,.08);border-top:6px solid var(--sc)}
+.xw-tip{font-size:14.5px;color:var(--mut)}
+.xw-grid{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:0;width:100%;max-width:440px;margin:0 auto 12px;border:2px solid var(--navy)}
+.xw-c{position:relative;aspect-ratio:1/1;border:1px solid #9a927f;background:#fff}
+.xw-b{background:var(--navy);border-color:var(--navy)}
+.xw-n{position:absolute;top:1px;left:2px;font-size:9.5px;line-height:1;color:#333;pointer-events:none;font-weight:600}
+.xw-c input{position:absolute;inset:0;width:100%;height:100%;border:0;margin:0;padding:8px 0 0;background:transparent;text-align:center;font:700 clamp(13px,4.6vw,20px)/1 'Source Sans 3',Arial,sans-serif;color:var(--navy);text-transform:uppercase;caret-color:transparent;border-radius:0;-webkit-appearance:none}
+.xw-c input:focus{outline:none;background:#ffe7b0}
+.xw-on{background:#e9e1f5;background:color-mix(in srgb,var(--sc) 16%,#fff)}
+.xw-ok input{color:#1b7a3a}
+.xw-bad{background:#fde2e2}
+.xw-bad input{color:#b3261e}
+.xw-btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 12px}
+.xw-btns button{font:600 15px 'Source Sans 3',Arial,sans-serif;background:var(--sc);color:#fff;border:0;border-radius:999px;padding:8px 16px;cursor:pointer}
+.xw-btns button:hover,.xw-btns button:focus{background:var(--gold)}
+.xw-clues{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px}
+.xw-list{list-style:none;margin:0 0 8px;padding:0}
+.xw-list li{padding:4px 0;border-bottom:1px solid #eee6d8;cursor:pointer;font-size:15.5px}
+.xw-list strong{color:var(--sc);display:inline-block;min-width:1.6em}
+@media (max-width:520px){.xw-clues{grid-template-columns:1fr}.xw{padding:10px}}
+
+.c0{--sc:#C2477A}.c1{--sc:#5B2C83}.c2{--sc:#1E3A5F}.c3{--sc:#2E7D4F}.c4{--sc:#0D72A1}.c5{--sc:#B5800A}:root{--h1c:#C2477A;--h2c:#5B2C83}
+</style>
+</head>
+<body>
+<div class="bar"><a href="https://saintjohnschurch.org/sj-parish-bulletins/#sj-lang-es">← Boletines</a><a class="give" href="https://saintjohnschurch.org/sj-support-our-parish/#sj-lang-es">♥ Apoya Nuestra Parroquia</a></div>
+<main>
+<header class="hd"><p class="pn">La Comunidad Católica de San Juan Evangelista</p><p class="ad">1061 S. Ellington Parkway, Lewisburg, TN 37091</p><h1>Tercer Domingo de Adviento</h1>
+<p class="dt">13 de diciembre de 2026</p>
+<p class="vs">Vivan siempre alegres, oren sin cesar.</p>
+<p class="vr">— 1 Tesalonicenses 5:16-17</p>
+</header>
+<section class="c0">
+<h2>¡ALÉGRATE!</h2>
+<div class="card">
+<p>¡Isaías realmente nos proclama una buena nueva! La venida del Señor no trae tristeza, culpa, miedo, ira ni condena. No, la venida del Señor es fuente de júbilo y consuelo. No basta con decirlo una vez: las lecturas de hoy están llenas de júbilo. El Magníficat de María reemplaza hoy a nuestro salmo, y nuestra segunda lectura nos anima a alegrarnos, dar gracias y rendir alabanza. Este es el significado principal de la palabra griega para eucaristía. Se nos insta a alegrarnos y dar gracias, porque la venida del Señor trae júbilo, curación, libertad, perdón y vindicación. ¡Hace que la tierra eche brotes de vida nueva! ¡Buenas noticias!</p>
+<p class="credit">Copyright © J. S. Paluch Co., Inc.</p>
+</div>
+</section>
+<section class="c1">
+<h2>¡Gracias!</h2>
+<div class="ph-grid">
+<figure class="ph" style="--pc:#1E3A5F"><img src="img/20261213-giving-tree.jpg" width="1200" height="900" loading="lazy" alt="Regalos, bolsas y cajas del Árbol de Regalos reunidos en el salón de la iglesia, junto al árbol de madera y un árbol de Navidad iluminado."><figcaption><h3>Nuestro Árbol de Regalos</h3>
+<p>¡Gracias a todos los que donaron regalos a través de nuestro Árbol de Regalos este año! Un agradecimiento especial a Andrea Warf por coordinar el árbol una vez más, y a las voluntarias del Grupo de Mujeres que envolvieron todos los regalos.</p>
+</figcaption></figure>
+<figure class="ph" style="--pc:#2E7D4F"><img src="img/20261213-nativity-scene.jpg" width="1200" height="900" loading="lazy" alt="El Nacimiento frente a la iglesia de noche, iluminado con luces moradas y blancas entre dos árboles iluminados."><figcaption><h3>Nuestro Nacimiento</h3>
+<p>Gracias a nuestra comunidad hispana por construir el <a href="https://es.wikipedia.org/wiki/Belenismo" target="_blank" rel="noopener">Nacimiento</a> frente a la iglesia. ¡Pasen a verlo en este Adviento y Navidad!</p>
+</figcaption></figure>
+<figure class="ph" style="--pc:#0D72A1"><img src="img/20261213-thanksgiving-altar.jpg" width="1080" height="810" loading="lazy" alt="El altar decorado para el Día de Acción de Gracias con flores de otoño, calabazas y hojas, bajo el crucifijo."><figcaption><h3>Nuestro Altar de Acción de Gracias</h3>
+<p>Gracias a los miembros de nuestra parroquia que decoraron el altar para el Día de Acción de Gracias.</p>
+</figcaption></figure>
+</div>
+</section>
+<section class="c2">
+<h2>Misas de la Semana</h2>
+<p class="go"><a href="https://saintjohnschurch.org/sj-mass-liturgy-times/#sj-lang-es">Horarios de Misa y Liturgia&nbsp;›</a></p>
+<ul class="mass">
+<li><strong>Dom. 13 de diciembre</strong> 9:00 AM y 12:00 PM — Español</li>
+<li><strong>Lun. 14 de diciembre</strong> 8:30 AM</li>
+<li><strong>Mar. 15 de diciembre</strong> 8:30 AM</li>
+<li><strong>Mié. 16 de diciembre</strong> 8:30 AM y 6:30 PM</li>
+<li><strong>Jue. 17 de diciembre</strong> 8:30 AM</li>
+<li><strong>Vie. 18 de diciembre</strong> 8:30 AM</li>
+<li><strong>Sáb. 19 de diciembre</strong> 8:30 AM y 5:30 PM</li>
+<li><strong>Dom. 20 de diciembre</strong> 9:00 AM y 12:00 PM — Español</li>
+</ul>
+</section>
+<section class="c3">
+<h2>Anuncios</h2>
+<p class="go"><a href="https://saintjohnschurch.org/sj-announcements-events/#sj-lang-es">Anuncios y Eventos&nbsp;›</a></p>
+<div class="card">
+<h3>Servicio de Penitencia de Adviento — Lunes 14 de diciembre, 6:00 PM</h3>
+<p class="go"><a href="https://saintjohnschurch.org/sj-mass-liturgy-times/#sj-lang-es">Horarios de Misa y Liturgia&nbsp;›</a></p>
+<p><strong>Habrá un Servicio de Penitencia de Adviento el lunes 14 de diciembre a las 6:00 PM.</strong></p>
+</div>
+<div class="card">
+<h3>Formación en la Fe — Clases Hoy; la Próxima Clase Es el 10 de Enero</h3>
+<p class="go"><a href="https://saintjohnschurch.org/sj-ccd/#sj-lang-es">Educación Religiosa (CCD)&nbsp;›</a></p>
+<p><strong>Las clases de Formación en la Fe se reunirán hoy a las 10:15 AM. Las clases no se volverán a reunir hasta el 10 de enero de 2027.</strong></p>
+</div>
+<div class="card">
+<h3>Fondo para la Jubilación de Religiosos — Colecta Este Fin de Semana</h3>
+<p class="go"><a href="https://saintjohnschurch.org/sj-support-our-parish/#sj-lang-es">Apoya Nuestra Parroquia&nbsp;›</a></p>
+<p><strong>Dedicaron su vida al servicio; ahora necesitan nuestra ayuda.</strong> Durante décadas, religiosas, religiosos y sacerdotes de órdenes religiosas enseñaron, oraron y cuidaron de los necesitados. Muchos ahora enfrentan la jubilación con pocos ahorros. Su donación al Fondo para la Jubilación de Religiosos asegura un apoyo vital para la atención médica y la vida diaria, para que puedan envejecer con dignidad. Por favor, done generosamente hoy, ya sea en la colecta parroquial o en línea en retiredreligious.org.</p>
+</div>
+<div class="card">
+<h3>Caballeros de Colón — Gracias por la Colecta de Alimentos</h3>
+<p class="go"><a href="https://saintjohnschurch.org/sj-knights-of-columbus/#sj-lang-es">Caballeros de Colón&nbsp;›</a></p>
+<p>Los Caballeros de Colón realizaron una colecta de alimentos no perecederos el mes pasado. Recolectaron más de 200 libras de alimentos, que se entregaron a Hopetown, una organización benéfica local de Lewisburg que ayuda a las personas necesitadas de nuestra comunidad. Los Caballeros de Colón agradecen a todos los que donaron y ayudaron a que esta colecta fuera un éxito.</p>
+</div>
+<div class="card">
+<h3>Calendarios Parroquiales 2027</h3>
+<p>Recoge un calendario 2027 en el pasillo o vestíbulo. Hay calendarios disponibles en inglés y en español.</p>
+</div>
+<div class="card">
+<h3>Área de Juegos — Por Favor, Mantengan Alejados a los Niños</h3>
+<p class="go"><a href="https://saintjohnschurch.org/building-maintenance/#sj-lang-es">Mantenimiento de Edificios&nbsp;›</a></p>
+<p>El equipo de juego del Arca de Noé se está desmontando debido a problemas estructurales/madera podrida. Por seguridad, por favor mantengan a sus hijos alejados del área de juegos hasta que haya sido retirado.</p>
+</div>
+<div class="card">
+<h3>Flores de Navidad — En Memoria o en Honor de un Ser Querido</h3>
+<p class="go"><a href="https://saintjohnschurch.org/sj-support-our-parish/#sj-lang-es">Apoya Nuestra Parroquia&nbsp;›</a></p>
+<p>Si desea hacer una donación para las flores de Navidad en memoria o en honor de un ser querido, tome un sobre verde de la mesa del salón o del vestíbulo y póngalo en la canasta de la colecta.</p>
+</div>
+<div class="card">
+<h3>Donaciones en Línea</h3>
+<p class="go"><a href="https://saintjohnschurch.org/sj-support-our-parish/#sj-lang-es">Apoya Nuestra Parroquia&nbsp;›</a></p>
+<p>Aquí está el código QR establecido si desea hacer su donación a la parroquia en línea.</p>
+</div>
+</section>
+<section class="c4">
+<h2>Lecturas de Hoy</h2>
+<p class="go"><a href="https://arkooshgr.github.io/sj-readings/go.html?lang=es">Lecturas de Misa de Hoy&nbsp;›</a></p>
+<div class="card">
+<p><strong>Primera Lectura: </strong>Así como un huerto hace brotar sus semillas, así hará Dios brotar la justicia ante todas las naciones (Isaías 61:1-2a, 10-11).</p>
+<p><strong>Salmo: </strong>Mi alma se alegra en mi Dios (Isaías 61:10b).</p>
+<p><strong>Segunda Lectura: </strong>No apaguen el Espíritu. No desprecien las profecías. Examínenlo todo y quédense con lo bueno (1 Tesalonicenses 5:16-24).</p>
+<p><strong>Evangelio: </strong>Yo soy la voz que grita en el desierto: enderecen el camino del Señor (Juan 1:6-8, 19-28).</p>
+</div>
+</section>
+<section class="c5">
+<h2>Lecturas de la Semana</h2>
+<p class="go"><a href="https://arkooshgr.github.io/sj-readings/go.html?lang=es">Lecturas de Misa de Hoy&nbsp;›</a></p>
+<div class="card">
+<p><strong>Lunes: </strong>Nm 24:2-7, 15-17a; Sal 25:4-5ab, 6, 7bc, 8-9; Mt 21:23-27</p>
+<p><strong>Martes: </strong>Sof 3:1-2, 9-13; Sal 34:2-3, 6-7, 17-18, 19, 23; Mt 21:28-32</p>
+<p><strong>Miércoles: </strong>Is 45:6c-8, 18, 21c-25; Sal 85:9ab, 10, 11-12, 13-14; Lc 7:18b-23</p>
+<p><strong>Jueves: </strong>Gn 49:2, 8-10; Sal 72:1-2, 3-4ab, 7-8, 17; Mt 1:1-17</p>
+<p><strong>Viernes: </strong>Jr 23:5-8; Sal 72:1-2, 12-13, 18-19; Mt 1:18-25</p>
+<p><strong>Sábado: </strong>Jue 13:2-7, 24-25a; Sal 71:3-4a, 5-6ab, 16-17; Lc 1:5-25</p>
+<p><strong>Domingo: </strong>2 Sm 7:1-5, 8b-12, 14a, 16; Sal 89:2-5, 27, 29; Rom 16:25-27; Lc 1:26-38</p>
+</div>
+</section>
+<section class="c0">
+<h2>Reflexionando sobre la Palabra</h2>
+<div class="card">
+<p><em>¡Gaudete!</em> ¡Alégrense! Hoy se nos recuerda que debemos alegrarnos de corazón en el Señor y no apagar el espíritu. En lo que para gran parte del mundo es la época más oscura del año, estamos llamados a enfrentar la oscuridad con gran alegría y a no contenernos ante lo que el Espíritu derrama sobre nosotros. Quienes entre nosotros pueden llevar la alegría están llamados a anunciar buenas noticias. Sea cual sea la clase de tiempo que vivamos este año, la alegría sigue ahí. Dios todavía tiene grandes y buenas noticias para todos nosotros, sin importar la oscuridad que deba vencer.</p>
+<p>¿Podemos oír nuestra propia voz como la que grita en el desierto? ¿Nos vemos como quienes preparan el camino para la gran alegría que viene? Puede que para algunos de nosotros sea un tiempo de necesitar recibir buenas noticias, de recibir la luz y la alegría en medio de la oscuridad. Y muchos otros estamos llamados a ser portadores de luz y alegría, a dar testimonio de la luz que puede ser difícil de encontrar y que, sin embargo, siempre encontrará la manera de brillar en la oscuridad. ¿Dónde se ve usted en esta época del año? ¿Es un tiempo para llevar la luz o para buscarla? Quizá haya un poco de ambas cosas. Como sea que haya tomado forma este tiempo y cualquiera que sea el papel que le toque vivir, su voz tiene un lugar en él. ¿Puede oír su propia voz como la que grita en el desierto?</p>
+<p class="credit">Extracto de Living the Word</p>
+</div>
+</section>
+<section class="c1">
+<h2>Crucigrama de Adviento</h2>
+<p>¡Nuestro primer crucigrama parroquial! Todas las respuestas son palabras católicas conocidas, y muchas vienen de este tiempo de Adviento. Escriba las respuestas sin acentos.</p>
+<div class="xw" data-ans="#####ROSA#|#V#P####D#|BELEN###V#|#L#S#MARIA|#A#E####E#|###B#AMEN#|J#OREN##T#|O##E#GOZO#|S####E####|ESTRELLA##" style="--n:10">
+<p class="xw-tip">Toque un cuadro y escriba (sin acentos). Tóquelo otra vez para cambiar entre horizontal y vertical.</p>
+<div class="xw-grid">
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><span class="xw-n">1</span><input data-r="0" data-c="5" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="1 Horizontales"></div>
+<div class="xw-c"><input data-r="0" data-c="6" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="1 Horizontales"></div>
+<div class="xw-c"><input data-r="0" data-c="7" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="1 Horizontales"></div>
+<div class="xw-c"><span class="xw-n">2</span><input data-r="0" data-c="8" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="1 Horizontales, 2 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><span class="xw-n">3</span><input data-r="1" data-c="1" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="3 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><span class="xw-n">4</span><input data-r="1" data-c="3" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="4 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="1" data-c="8" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="2 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><span class="xw-n">5</span><input data-r="2" data-c="0" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="5 Horizontales"></div>
+<div class="xw-c"><input data-r="2" data-c="1" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="5 Horizontales, 3 Verticales"></div>
+<div class="xw-c"><input data-r="2" data-c="2" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="5 Horizontales"></div>
+<div class="xw-c"><input data-r="2" data-c="3" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="5 Horizontales, 4 Verticales"></div>
+<div class="xw-c"><input data-r="2" data-c="4" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="5 Horizontales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="2" data-c="8" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="2 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="3" data-c="1" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="3 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="3" data-c="3" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="4 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><span class="xw-n">6</span><input data-r="3" data-c="5" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="6 Horizontales"></div>
+<div class="xw-c"><input data-r="3" data-c="6" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="6 Horizontales"></div>
+<div class="xw-c"><input data-r="3" data-c="7" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="6 Horizontales"></div>
+<div class="xw-c"><input data-r="3" data-c="8" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="6 Horizontales, 2 Verticales"></div>
+<div class="xw-c"><input data-r="3" data-c="9" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="6 Horizontales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="4" data-c="1" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="3 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="4" data-c="3" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="4 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="4" data-c="8" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="2 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="5" data-c="3" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="4 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><span class="xw-n">7</span><input data-r="5" data-c="5" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="7 Horizontales, 7 Verticales"></div>
+<div class="xw-c"><input data-r="5" data-c="6" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="7 Horizontales"></div>
+<div class="xw-c"><input data-r="5" data-c="7" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="7 Horizontales"></div>
+<div class="xw-c"><input data-r="5" data-c="8" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="7 Horizontales, 2 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><span class="xw-n">8</span><input data-r="6" data-c="0" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="8 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><span class="xw-n">9</span><input data-r="6" data-c="2" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="9 Horizontales"></div>
+<div class="xw-c"><input data-r="6" data-c="3" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="9 Horizontales, 4 Verticales"></div>
+<div class="xw-c"><input data-r="6" data-c="4" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="9 Horizontales"></div>
+<div class="xw-c"><input data-r="6" data-c="5" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="9 Horizontales, 7 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="6" data-c="8" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="2 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="7" data-c="0" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="8 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="7" data-c="3" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="4 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><span class="xw-n">10</span><input data-r="7" data-c="5" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="10 Horizontales, 7 Verticales"></div>
+<div class="xw-c"><input data-r="7" data-c="6" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="10 Horizontales"></div>
+<div class="xw-c"><input data-r="7" data-c="7" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="10 Horizontales"></div>
+<div class="xw-c"><input data-r="7" data-c="8" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="10 Horizontales, 2 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="8" data-c="0" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="8 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="8" data-c="5" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="7 Verticales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><span class="xw-n">11</span><input data-r="9" data-c="0" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="11 Horizontales, 8 Verticales"></div>
+<div class="xw-c"><input data-r="9" data-c="1" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="11 Horizontales"></div>
+<div class="xw-c"><input data-r="9" data-c="2" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="11 Horizontales"></div>
+<div class="xw-c"><input data-r="9" data-c="3" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="11 Horizontales"></div>
+<div class="xw-c"><input data-r="9" data-c="4" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="11 Horizontales"></div>
+<div class="xw-c"><input data-r="9" data-c="5" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="11 Horizontales, 7 Verticales"></div>
+<div class="xw-c"><input data-r="9" data-c="6" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="11 Horizontales"></div>
+<div class="xw-c"><input data-r="9" data-c="7" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="11 Horizontales"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+</div>
+<div class="xw-btns"><button type="button" data-act="check">Revisar</button><button type="button" data-act="reveal">Ver respuestas</button><button type="button" data-act="clear">Borrar</button></div>
+<div class="xw-clues">
+<div><h3>Horizontales</h3><ul class="xw-list">
+<li data-r="0" data-c="5" data-d="a"><strong>1</strong> Color de la vela que encendemos este domingo (4)</li>
+<li data-r="2" data-c="0" data-d="a"><strong>5</strong> Pueblo donde nació Jesús (5)</li>
+<li data-r="3" data-c="5" data-d="a"><strong>6</strong> Madre de Jesús (5)</li>
+<li data-r="5" data-c="5" data-d="a"><strong>7</strong> Última palabra de una oración (4)</li>
+<li data-r="6" data-c="2" data-d="a"><strong>9</strong> «Vivan siempre alegres, ___ sin cesar.» (1 Tesalonicenses 5:17) (4)</li>
+<li data-r="7" data-c="5" data-d="a"><strong>10</strong> El domingo de Gaudete es un día de ___ (4)</li>
+<li data-r="9" data-c="0" data-d="a"><strong>11</strong> Guió a los Magos hasta Jesús (8)</li>
+</ul></div>
+<div><h3>Verticales</h3><ul class="xw-list">
+<li data-r="0" data-c="8" data-d="d"><strong>2</strong> Tiempo de espera y preparación para la Navidad (8)</li>
+<li data-r="1" data-c="1" data-d="d"><strong>3</strong> La corona de Adviento tiene cuatro (4)</li>
+<li data-r="1" data-c="3" data-d="d"><strong>4</strong> Allí acostaron al Niño Jesús (7)</li>
+<li data-r="5" data-c="5" data-d="d"><strong>7</strong> Gabriel fue uno (5)</li>
+<li data-r="6" data-c="0" data-d="d"><strong>8</strong> Esposo de María (4)</li>
+</ul></div>
+</div></div>
+</section>
+<section class="c2">
+<h2>Declaración de Misión</h2>
+<p class="go"><a href="https://saintjohnschurch.org/sj-our-parish-and-ministries/#sj-lang-es">Nuestra Parroquia y Ministerios&nbsp;›</a></p>
+<div class="card">
+<p><em>Nosotros, los miembros de la iglesia católica San Juan Evangelista, reconocemos y respetamos nuestro carácter diverso y multicultural. Por la gracia de Dios, fomentaremos nuestra comunidad espiritual a través de la oración, el servicio y el ejemplo para convertirnos en una sola familia en Cristo.</em></p>
+</div>
+</section>
+<section class="c3">
+<h2>Adoración</h2>
+<p class="go"><a href="https://saintjohnschurch.org/sj-mass-liturgy-times/#sj-lang-es">Horarios de Misa y Liturgia&nbsp;›</a></p>
+<div class="card">
+<p>8:00 AM — 1er sábado del mes</p>
+<p>7:00 PM — 1er y 3er viernes (en español)</p>
+</div>
+</section>
+</main>
+<script>
+(function(){
+  document.querySelectorAll('.xw').forEach(function(box){
+    var ans = box.getAttribute('data-ans').split('|');
+    var H = ans.length, W = ans[0].length, dir = 'a', cur = null;
+    var cells = {};
+    box.querySelectorAll('input').forEach(function(inp){ cells[inp.dataset.r + ',' + inp.dataset.c] = inp; });
+    function at(r, c){ return cells[r + ',' + c] || null; }
+    function hasRun(r, c, d){ return d === 'a' ? (at(r, c - 1) || at(r, c + 1)) : (at(r - 1, c) || at(r + 1, c)); }
+    function word(r, c, d){
+      var dr = d === 'a' ? 0 : 1, dc = d === 'a' ? 1 : 0, list = [];
+      while (at(r - dr, c - dc)) { r -= dr; c -= dc; }
+      while (at(r, c)) { list.push(at(r, c)); r += dr; c += dc; }
+      return list;
+    }
+    function paint(){
+      box.querySelectorAll('.xw-on').forEach(function(x){ x.classList.remove('xw-on'); });
+      if (!cur) return;
+      word(+cur.dataset.r, +cur.dataset.c, dir).forEach(function(x){ x.parentNode.classList.add('xw-on'); });
+    }
+    function go(inp){ if (inp) { inp.focus(); inp.select && inp.select(); } }
+    function step(n){
+      if (!cur) return;
+      var r = +cur.dataset.r, c = +cur.dataset.c;
+      var nx = dir === 'a' ? at(r, c + n) : at(r + n, c);
+      if (nx) go(nx);
+    }
+    box.querySelectorAll('input').forEach(function(inp){
+      inp.addEventListener('focus', function(){
+        if (!hasRun(+inp.dataset.r, +inp.dataset.c, dir)) dir = dir === 'a' ? 'd' : 'a';
+        cur = inp; paint();
+      });
+      inp.addEventListener('mousedown', function(){
+        if (cur === inp && hasRun(+inp.dataset.r, +inp.dataset.c, dir === 'a' ? 'd' : 'a')) {
+          dir = dir === 'a' ? 'd' : 'a'; paint();
+        }
+      });
+      inp.addEventListener('input', function(){
+        var v = (inp.value || '').normalize('NFD').replace(/[^A-Za-z]/g, '').toUpperCase();
+        inp.value = v.slice(-1);
+        inp.parentNode.classList.remove('xw-bad', 'xw-ok');
+        if (inp.value) step(1);
+      });
+      inp.addEventListener('keydown', function(e){
+        var r = +inp.dataset.r, c = +inp.dataset.c;
+        if (e.key === 'Backspace' && !inp.value) { e.preventDefault(); step(-1); if (cur) { cur.value = ''; } }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); dir = 'a'; go(at(r, c + 1) || inp); paint(); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); dir = 'a'; go(at(r, c - 1) || inp); paint(); }
+        else if (e.key === 'ArrowDown') { e.preventDefault(); dir = 'd'; go(at(r + 1, c) || inp); paint(); }
+        else if (e.key === 'ArrowUp') { e.preventDefault(); dir = 'd'; go(at(r - 1, c) || inp); paint(); }
+      });
+    });
+    box.querySelectorAll('.xw-list li').forEach(function(li){
+      li.addEventListener('click', function(){ dir = li.dataset.d; go(at(+li.dataset.r, +li.dataset.c)); paint(); });
+    });
+    box.querySelectorAll('.xw-btns button').forEach(function(b){
+      b.addEventListener('click', function(){
+        Object.keys(cells).forEach(function(k){
+          var inp = cells[k], want = ans[+inp.dataset.r][+inp.dataset.c], td = inp.parentNode;
+          td.classList.remove('xw-bad', 'xw-ok');
+          if (b.dataset.act === 'reveal') { inp.value = want; td.classList.add('xw-ok'); }
+          else if (b.dataset.act === 'clear') { inp.value = ''; }
+          else if (inp.value) { td.classList.add(inp.value === want ? 'xw-ok' : 'xw-bad'); }
+        });
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

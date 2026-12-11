@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Third Sunday of Advent — December 13, 2026 — St. John the Evangelist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1e3a5f;--gold:#b5800a;--cream:#faf8f3;--tx:#2b2b2b;--mut:#6b6355;--sc:#1e3a5f;--h1c:#5b2c83;--h2c:#1e3a5f}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--tx);font-family:'Source Sans 3',Arial,sans-serif;font-size:17px;line-height:1.55;overflow-x:hidden}
+.bar{position:sticky;top:0;z-index:10;background:var(--navy);padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:8px 12px;flex-wrap:wrap}
+.bar a{color:#fff;text-decoration:none;font-weight:600;font-size:15px}
+.bar a.give{background:var(--gold);color:#fff;border-radius:999px;padding:5px 12px;font-size:14px;white-space:nowrap}
+main{max-width:760px;margin:0 auto;padding:18px 16px 48px}
+/* masthead: a colored band (Dec 10, 2026); its two colors are the week's first two palette colors */
+.hd{text-align:center;color:#fff;background:linear-gradient(135deg,var(--h1c),var(--h2c));border-radius:18px;padding:20px 16px 18px;margin:4px 0 6px;box-shadow:0 6px 18px rgba(30,58,95,.18)}
+.pn{font-weight:700;margin:2px 0;font-size:16px;color:#fff}
+.ad{color:rgba(255,255,255,.85);margin:0 0 10px;font-size:13px}
+h1{font-family:'Playfair Display',Georgia,serif;color:#fff;font-size:30px;line-height:1.2;margin:6px 0 6px}
+.dt{display:inline-block;background:rgba(255,255,255,.18);color:#ffe7b0;font-weight:700;margin:2px 0 12px;font-size:16px;padding:3px 14px;border-radius:999px}
+.vs{font-style:italic;color:#fff;margin:0 0 4px;font-size:18px}
+.vr{font-style:italic;color:rgba(255,255,255,.85);font-size:13px;margin:0}
+/* sections: each heading in its own color (--sc comes from the c0..c5 classes) */
+section{margin:26px 0 0}
+h2{font-family:'Playfair Display',Georgia,serif;color:#fff;background:var(--sc);font-size:22px;line-height:1.25;border-radius:12px;padding:9px 16px;margin:0 0 12px}
+h3{color:var(--sc);font-size:17.5px;line-height:1.3;margin:0 0 6px}
+p{margin:0 0 12px}
+p.credit{font-style:italic;color:var(--mut);font-size:13.5px}
+strong{color:var(--navy)}
+.card{background:#fff;border-left:6px solid var(--sc);border-radius:12px;padding:14px 16px 2px;margin:0 0 12px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.card strong{color:var(--sc)}
+ul.mass{list-style:none;margin:0;padding:0;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);border-left:6px solid var(--sc)}
+ul.mass li{padding:8px 14px;border-bottom:1px solid #eee6d8}
+ul.mass li:last-child{border-bottom:none}
+ul.mass li:nth-child(odd){background:#f6f2ff;background:color-mix(in srgb,var(--sc) 7%,#fff)}
+ul.mass strong{color:var(--sc)}
+p.go{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+p.go a{display:inline-block;background:var(--sc);color:#fff;text-decoration:none;font-weight:600;font-size:14.5px;line-height:1.25;padding:7px 14px;border-radius:999px}
+p.go a:hover,p.go a:focus{background:var(--gold)}
+/* thank-you photos (Dec 10, 2026) */
+.ph-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.ph{margin:0;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.08);border-top:6px solid var(--pc)}
+.ph img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#eee}
+.ph figcaption{padding:12px 14px 2px}
+.ph h3{color:var(--pc)}
+.ph a{color:var(--pc);font-weight:600}
+/* crossword (Dec 10, 2026): squares are inputs, so it works with a phone keyboard */
+.xw{background:#fff;border-radius:14px;padding:14px;box-shadow:0 3px 12px rgba(0,0,0,.08);border-top:6px solid var(--sc)}
+.xw-tip{font-size:14.5px;color:var(--mut)}
+.xw-grid{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:0;width:100%;max-width:440px;margin:0 auto 12px;border:2px solid var(--navy)}
+.xw-c{position:relative;aspect-ratio:1/1;border:1px solid #9a927f;background:#fff}
+.xw-b{background:var(--navy);border-color:var(--navy)}
+.xw-n{position:absolute;top:1px;left:2px;font-size:9.5px;line-height:1;color:#333;pointer-events:none;font-weight:600}
+.xw-c input{position:absolute;inset:0;width:100%;height:100%;border:0;margin:0;padding:8px 0 0;background:transparent;text-align:center;font:700 clamp(13px,4.6vw,20px)/1 'Source Sans 3',Arial,sans-serif;color:var(--navy);text-transform:uppercase;caret-color:transparent;border-radius:0;-webkit-appearance:none}
+.xw-c input:focus{outline:none;background:#ffe7b0}
+.xw-on{background:#e9e1f5;background:color-mix(in srgb,var(--sc) 16%,#fff)}
+.xw-ok input{color:#1b7a3a}
+.xw-bad{background:#fde2e2}
+.xw-bad input{color:#b3261e}
+.xw-btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 12px}
+.xw-btns button{font:600 15px 'Source Sans 3',Arial,sans-serif;background:var(--sc);color:#fff;border:0;border-radius:999px;padding:8px 16px;cursor:pointer}
+.xw-btns button:hover,.xw-btns button:focus{background:var(--gold)}
+.xw-clues{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px}
+.xw-list{list-style:none;margin:0 0 8px;padding:0}
+.xw-list li{padding:4px 0;border-bottom:1px solid #eee6d8;cursor:pointer;font-size:15.5px}
+.xw-list strong{color:var(--sc);display:inline-block;min-width:1.6em}
+@media (max-width:520px){.xw-clues{grid-template-columns:1fr}.xw{padding:10px}}
+
+.c0{--sc:#C2477A}.c1{--sc:#5B2C83}.c2{--sc:#1E3A5F}.c3{--sc:#2E7D4F}.c4{--sc:#0D72A1}.c5{--sc:#B5800A}:root{--h1c:#C2477A;--h2c:#5B2C83}
+</style>
+</head>
+<body>
+<div class="bar"><a href="https://saintjohnschurch.org/sj-parish-bulletins/">← All Bulletins</a><a class="give" href="https://saintjohnschurch.org/sj-support-our-parish/">♥ Support Our Parish</a></div>
+<main>
+<header class="hd"><p class="pn">The Catholic Community of St. John the Evangelist</p><p class="ad">1061 S. Ellington Parkway, Lewisburg, TN 37091</p><h1>Third Sunday of Advent</h1>
+<p class="dt">December 13, 2026</p>
+<p class="vs">Rejoice always. Pray without ceasing.</p>
+<p class="vr">— 1 Thessalonians 5:16-17</p>
+</header>
+<section class="c0">
+<h2>REJOICE</h2>
+<div class="card">
+<p>Isaiah proclaims truly good news to us! God’s coming brings not sadness, guilt, fear, wrath, or condemnation. No, God’s coming is a source of comfort and joy. Saying it once is not enough, for today’s readings are full of joy. Mary’s Magnificat substitutes for our psalm today, and our second reading encourages us to rejoice, to give thanks and praise. This is the root meaning of the Greek word for Eucharist. We are urged to rejoice and give thanks, because the coming of the Lord brings joy, healing, liberty, release, and vindication. It makes the very earth spring up with new life! Good tidings!</p>
+<p class="credit">Copyright © J. S. Paluch Co., Inc.</p>
+</div>
+</section>
+<section class="c1">
+<h2>Thank You!</h2>
+<div class="ph-grid">
+<figure class="ph" style="--pc:#1E3A5F"><img src="img/20261213-giving-tree.jpg" width="1200" height="900" loading="lazy" alt="Gifts, bags and boxes from the Giving Tree gathered in the church hall, beside the wooden Giving Tree and a lighted Christmas tree."><figcaption><h3>Our Giving Tree</h3>
+<p>Thank you to everyone who gave gifts through our Giving Tree this year! A special thank-you to Andrea Warf for coordinating the tree again, and to the Women’s Group volunteers who wrapped all the gifts.</p>
+</figcaption></figure>
+<figure class="ph" style="--pc:#2E7D4F"><img src="img/20261213-nativity-scene.jpg" width="1200" height="900" loading="lazy" alt="The Nativity scene in front of the church at night, lit with purple and white lights between two lighted evergreen trees."><figcaption><h3>Our Nativity Scene</h3>
+<p>Thank you to our Spanish community for building the <a href="https://en.wikipedia.org/wiki/Nativity_scene" target="_blank" rel="noopener">Nativity scene</a> in front of the church. Stop by and see it this Advent and Christmas!</p>
+</figcaption></figure>
+<figure class="ph" style="--pc:#0D72A1"><img src="img/20261213-thanksgiving-altar.jpg" width="1080" height="810" loading="lazy" alt="The altar decorated for Thanksgiving with autumn flowers, pumpkins and leaves, beneath the crucifix."><figcaption><h3>Our Thanksgiving Altar</h3>
+<p>Thank you to the members of our parish who decorated the altar for Thanksgiving.</p>
+</figcaption></figure>
+</div>
+</section>
+<section class="c2">
+<h2>Masses for the Week</h2>
+<p class="go"><a href="https://saintjohnschurch.org/sj-mass-liturgy-times/">Mass &amp; Liturgy Times&nbsp;›</a></p>
+<ul class="mass">
+<li><strong>Sun. Dec. 13</strong> 9:00 AM &amp; 12:00 PM — Spanish</li>
+<li><strong>Mon. Dec. 14</strong> 8:30 AM</li>
+<li><strong>Tues. Dec. 15</strong> 8:30 AM</li>
+<li><strong>Weds. Dec. 16</strong> 8:30 AM &amp; 6:30 PM</li>
+<li><strong>Thurs. Dec. 17</strong> 8:30 AM</li>
+<li><strong>Fri. Dec. 18</strong> 8:30 AM</li>
+<li><strong>Sat. Dec. 19</strong> 8:30 AM &amp; 5:30 PM</li>
+<li><strong>Sun. Dec. 20</strong> 9:00 AM &amp; 12:00 PM — Spanish</li>
+</ul>
+</section>
+<section class="c3">
+<h2>Announcements</h2>
+<p class="go"><a href="https://saintjohnschurch.org/sj-announcements-events/">Announcements &amp; Events&nbsp;›</a></p>
+<div class="card">
+<h3>Advent Penance Service — Monday, December 14, 6:00 PM</h3>
+<p class="go"><a href="https://saintjohnschurch.org/sj-mass-liturgy-times/">Mass &amp; Liturgy Times&nbsp;›</a></p>
+<p><strong>There will be an Advent Penance Service on Monday, December 14, at 6:00 PM.</strong></p>
+</div>
+<div class="card">
+<h3>Faith Formation — Classes Meet Today; Next Class January 10</h3>
+<p class="go"><a href="https://saintjohnschurch.org/sj-ccd/">Religious Education (CCD)&nbsp;›</a></p>
+<p><strong>Faith Formation classes will meet today at 10:15 AM. Classes will not meet again until January 10, 2027.</strong></p>
+</div>
+<div class="card">
+<h3>Retirement Fund for Religious — Collection This Weekend</h3>
+<p class="go"><a href="https://saintjohnschurch.org/sj-support-our-parish/">Support Our Parish&nbsp;›</a></p>
+<p><strong>They gave their lives in service—now they need our help.</strong> For decades, sisters, brothers, and religious order priests taught, prayed, and cared for those in need. Many now face retirement with little savings. Your gift to the Retirement Fund for Religious ensures vital support for health care and daily living—so they can age with dignity. Please give generously today—either through the parish collection or online at retiredreligious.org.</p>
+</div>
+<div class="card">
+<h3>Knights of Columbus — Thank You for the Food Drive</h3>
+<p class="go"><a href="https://saintjohnschurch.org/sj-knights-of-columbus/">Knights of Columbus&nbsp;›</a></p>
+<p>The Knights of Columbus held a non-perishable food drive last month. They collected over 200 pounds of food. It was delivered to Hopetown, a local charitable organization in Lewisburg helping those in need in our community. The Knights of Columbus would like to thank everyone who donated and helped make this collection a success.</p>
+</div>
+<div class="card">
+<h3>2027 Parish Calendars</h3>
+<p>Pick up a 2027 calendar in the hall or the vestibule. There are English and Spanish available.</p>
+</div>
+<div class="card">
+<h3>Playground — Please Keep Children Off</h3>
+<p class="go"><a href="https://saintjohnschurch.org/building-maintenance/">Building Maintenance&nbsp;›</a></p>
+<p>The Noah’s Ark play equipment is being dismantled because of structural issues/rotting wood. For safety please keep your children off the playground until it has been removed.</p>
+</div>
+<div class="card">
+<h3>Christmas Flowers — In Memory or in Honor of a Loved One</h3>
+<p class="go"><a href="https://saintjohnschurch.org/sj-support-our-parish/">Support Our Parish&nbsp;›</a></p>
+<p>If you would like to give a donation for Christmas flowers in memory or in honor of a loved one, pick up a green envelope on the table in the hall or foyer, and put it in the collection basket.</p>
+</div>
+<div class="card">
+<h3>Online Giving</h3>
+<p class="go"><a href="https://saintjohnschurch.org/sj-support-our-parish/">Support Our Parish&nbsp;›</a></p>
+<p>Here is the QR code if you would like to make a donation to the parish online.</p>
+</div>
+</section>
+<section class="c4">
+<h2>Today’s Readings</h2>
+<p class="go"><a href="https://arkooshgr.github.io/sj-readings/go.html">Today’s Mass Readings&nbsp;›</a></p>
+<div class="card">
+<p><strong>First Reading: </strong>As a garden makes its growth spring up, so will God make justice spring up before all the nations (Isaiah 61:1-2a, 10-11).</p>
+<p><strong>Psalm: </strong>My soul rejoices in my God (Isaiah 61:10b).</p>
+<p><strong>Second Reading: </strong>Do not quench the Spirit. Do not despise prophetic utterances. Test everything; retain what is good (1 Thessalonians 5:16-24).</p>
+<p><strong>Gospel: </strong>I am the voice of one crying out in the desert, make straight the way of the Lord (John 1:6-8, 19-28).</p>
+</div>
+</section>
+<section class="c5">
+<h2>Readings for the Week</h2>
+<p class="go"><a href="https://arkooshgr.github.io/sj-readings/go.html">Today’s Mass Readings&nbsp;›</a></p>
+<div class="card">
+<p><strong>Monday: </strong>Nm 24:2-7, 15-17a; Ps 25:4-5ab, 6, 7bc, 8-9; Mt 21:23-27</p>
+<p><strong>Tuesday: </strong>Zep 3:1-2, 9-13; Ps 34:2-3, 6-7, 17-18, 19, 23; Mt 21:28-32</p>
+<p><strong>Wednesday: </strong>Is 45:6c-8, 18, 21c-25; Ps 85:9ab, 10, 11-12, 13-14; Lk 7:18b-23</p>
+<p><strong>Thursday: </strong>Gn 49:2, 8-10; Ps 72:1-2, 3-4ab, 7-8, 17; Mt 1:1-17</p>
+<p><strong>Friday: </strong>Jer 23:5-8; Ps 72:1-2, 12-13, 18-19; Mt 1:18-25</p>
+<p><strong>Saturday: </strong>Jgs 13:2-7, 24-25a; Ps 71:3-4a, 5-6ab, 16-17; Lk 1:5-25</p>
+<p><strong>Sunday: </strong>2 Sm 7:1-5, 8b-12, 14a, 16; Ps 89:2-5, 27, 29; Rom 16:25-27; Lk 1:26-38</p>
+</div>
+</section>
+<section class="c0">
+<h2>Reflecting on the Word</h2>
+<div class="card">
+<p><em>Gaudete!</em> Rejoice! Today we are reminded to rejoice heartily in the Lord and not to quench the spirit. In what for much of the world is the darkest time of year, we are called to meet the darkness with great joy and to not hold back from what the Spirit is pouring out upon us. Those among us who can carry the joy are called to bring glad tidings. Whichever kind of season we know this year, the joy is still there. God still has great and glad tidings for all of us, no matter the darkness it must overcome.</p>
+<p>Can we hear our own voice as the one crying out in the wilderness? Do we see ourselves as the ones making way for the great joy that is coming? It may be a season for those of us who are the ones who might need to receive glad tidings, to receive the light and joy amid the dark. And for many of the rest of us, we are called to be bearers of light and joy, to testify to the light that can be difficult to find and yet will always find a way to shine through the darkness. Where can you see yourself this time of year? Is this a season to bear the light or to look for it? Perhaps there is a bit of both. However the season has taken shape and whatever role you may live into, your voice has a place within it. Can you hear your own voice as the one crying out in the wilderness?</p>
+<p class="credit">Excerpted from Living the Word</p>
+</div>
+</section>
+<section class="c1">
+<h2>Advent Crossword</h2>
+<p>Our first parish crossword! Every answer is a Catholic word you know, and many come from this Advent season.</p>
+<div class="xw" data-ans="MARY#####C|A###PRAY#A|N##J##M##N|G#JOY#E##D|E##S#ANGEL|ROSE#D###E|###P#V####|BETHLEHEM#|#####N####|####STAR##" style="--n:10">
+<p class="xw-tip">Tap a square and type. Tap it again to switch between Across and Down.</p>
+<div class="xw-grid">
+<div class="xw-c"><span class="xw-n">1</span><input data-r="0" data-c="0" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="1 Across, 1 Down"></div>
+<div class="xw-c"><input data-r="0" data-c="1" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="1 Across"></div>
+<div class="xw-c"><input data-r="0" data-c="2" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="1 Across"></div>
+<div class="xw-c"><input data-r="0" data-c="3" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="1 Across"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><span class="xw-n">2</span><input data-r="0" data-c="9" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="2 Down"></div>
+<div class="xw-c"><input data-r="1" data-c="0" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="1 Down"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><span class="xw-n">3</span><input data-r="1" data-c="4" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="3 Across"></div>
+<div class="xw-c"><input data-r="1" data-c="5" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="3 Across"></div>
+<div class="xw-c"><span class="xw-n">4</span><input data-r="1" data-c="6" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="3 Across, 4 Down"></div>
+<div class="xw-c"><input data-r="1" data-c="7" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="3 Across"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="1" data-c="9" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="2 Down"></div>
+<div class="xw-c"><input data-r="2" data-c="0" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="1 Down"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><span class="xw-n">5</span><input data-r="2" data-c="3" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="5 Down"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="2" data-c="6" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="4 Down"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="2" data-c="9" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="2 Down"></div>
+<div class="xw-c"><input data-r="3" data-c="0" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="1 Down"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><span class="xw-n">6</span><input data-r="3" data-c="2" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="6 Across"></div>
+<div class="xw-c"><input data-r="3" data-c="3" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="6 Across, 5 Down"></div>
+<div class="xw-c"><input data-r="3" data-c="4" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="6 Across"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="3" data-c="6" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="4 Down"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="3" data-c="9" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="2 Down"></div>
+<div class="xw-c"><input data-r="4" data-c="0" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="1 Down"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="4" data-c="3" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="5 Down"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><span class="xw-n">7</span><input data-r="4" data-c="5" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="7 Across, 7 Down"></div>
+<div class="xw-c"><input data-r="4" data-c="6" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="7 Across, 4 Down"></div>
+<div class="xw-c"><input data-r="4" data-c="7" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="7 Across"></div>
+<div class="xw-c"><input data-r="4" data-c="8" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="7 Across"></div>
+<div class="xw-c"><input data-r="4" data-c="9" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="7 Across, 2 Down"></div>
+<div class="xw-c"><span class="xw-n">8</span><input data-r="5" data-c="0" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="8 Across, 1 Down"></div>
+<div class="xw-c"><input data-r="5" data-c="1" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="8 Across"></div>
+<div class="xw-c"><input data-r="5" data-c="2" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="8 Across"></div>
+<div class="xw-c"><input data-r="5" data-c="3" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="8 Across, 5 Down"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="5" data-c="5" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="7 Down"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="5" data-c="9" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="2 Down"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="6" data-c="3" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="5 Down"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="6" data-c="5" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="7 Down"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><span class="xw-n">9</span><input data-r="7" data-c="0" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="9 Across"></div>
+<div class="xw-c"><input data-r="7" data-c="1" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="9 Across"></div>
+<div class="xw-c"><input data-r="7" data-c="2" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="9 Across"></div>
+<div class="xw-c"><input data-r="7" data-c="3" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="9 Across, 5 Down"></div>
+<div class="xw-c"><input data-r="7" data-c="4" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="9 Across"></div>
+<div class="xw-c"><input data-r="7" data-c="5" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="9 Across, 7 Down"></div>
+<div class="xw-c"><input data-r="7" data-c="6" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="9 Across"></div>
+<div class="xw-c"><input data-r="7" data-c="7" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="9 Across"></div>
+<div class="xw-c"><input data-r="7" data-c="8" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="9 Across"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><input data-r="8" data-c="5" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="7 Down"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c"><span class="xw-n">10</span><input data-r="9" data-c="4" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="10 Across"></div>
+<div class="xw-c"><input data-r="9" data-c="5" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="10 Across, 7 Down"></div>
+<div class="xw-c"><input data-r="9" data-c="6" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="10 Across"></div>
+<div class="xw-c"><input data-r="9" data-c="7" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="10 Across"></div>
+<div class="xw-c xw-b"></div>
+<div class="xw-c xw-b"></div>
+</div>
+<div class="xw-btns"><button type="button" data-act="check">Check</button><button type="button" data-act="reveal">Show answers</button><button type="button" data-act="clear">Clear</button></div>
+<div class="xw-clues">
+<div><h3>Across</h3><ul class="xw-list">
+<li data-r="0" data-c="0" data-d="a"><strong>1</strong> Mother of Jesus (4)</li>
+<li data-r="1" data-c="4" data-d="a"><strong>3</strong> “Rejoice always. ___ without ceasing.” (1 Thessalonians 5:17) (4)</li>
+<li data-r="3" data-c="2" data-d="a"><strong>6</strong> Gaudete Sunday is a day of ___ (3)</li>
+<li data-r="4" data-c="5" data-d="a"><strong>7</strong> Gabriel was one (5)</li>
+<li data-r="5" data-c="0" data-d="a"><strong>8</strong> Color of the candle we light this Sunday (4)</li>
+<li data-r="7" data-c="0" data-d="a"><strong>9</strong> Town where Jesus was born (9)</li>
+<li data-r="9" data-c="4" data-d="a"><strong>10</strong> It led the Magi to Jesus (4)</li>
+</ul></div>
+<div><h3>Down</h3><ul class="xw-list">
+<li data-r="0" data-c="0" data-d="d"><strong>1</strong> Where the baby Jesus was laid (6)</li>
+<li data-r="0" data-c="9" data-d="d"><strong>2</strong> An Advent wreath holds four of these (6)</li>
+<li data-r="1" data-c="6" data-d="d"><strong>4</strong> The last word of a prayer (4)</li>
+<li data-r="2" data-c="3" data-d="d"><strong>5</strong> Husband of Mary (6)</li>
+<li data-r="4" data-c="5" data-d="d"><strong>7</strong> Season of waiting and preparing for Christmas (6)</li>
+</ul></div>
+</div></div>
+</section>
+<section class="c2">
+<h2>Mission Statement</h2>
+<p class="go"><a href="https://saintjohnschurch.org/sj-our-parish-and-ministries/">Our Parish &amp; Ministries&nbsp;›</a></p>
+<div class="card">
+<p><em>We, the members of Saint John the Evangelist Catholic Church, recognize and respect our diverse and multicultural character. By the grace of God, we will nurture our spiritual community through prayer, service, and example to become one family in Christ.</em></p>
+</div>
+</section>
+<section class="c3">
+<h2>Adoration</h2>
+<p class="go"><a href="https://saintjohnschurch.org/sj-mass-liturgy-times/">Mass &amp; Liturgy Times&nbsp;›</a></p>
+<div class="card">
+<p>8:00 AM — 1st Saturday of the month</p>
+<p>7:00 PM — 1st &amp; 3rd Friday (Spanish)</p>
+</div>
+</section>
+</main>
+<script>
+(function(){
+  document.querySelectorAll('.xw').forEach(function(box){
+    var ans = box.getAttribute('data-ans').split('|');
+    var H = ans.length, W = ans[0].length, dir = 'a', cur = null;
+    var cells = {};
+    box.querySelectorAll('input').forEach(function(inp){ cells[inp.dataset.r + ',' + inp.dataset.c] = inp; });
+    function at(r, c){ return cells[r + ',' + c] || null; }
+    function hasRun(r, c, d){ return d === 'a' ? (at(r, c - 1) || at(r, c + 1)) : (at(r - 1, c) || at(r + 1, c)); }
+    function word(r, c, d){
+      var dr = d === 'a' ? 0 : 1, dc = d === 'a' ? 1 : 0, list = [];
+      while (at(r - dr, c - dc)) { r -= dr; c -= dc; }
+      while (at(r, c)) { list.push(at(r, c)); r += dr; c += dc; }
+      return list;
+    }
+    function paint(){
+      box.querySelectorAll('.xw-on').forEach(function(x){ x.classList.remove('xw-on'); });
+      if (!cur) return;
+      word(+cur.dataset.r, +cur.dataset.c, dir).forEach(function(x){ x.parentNode.classList.add('xw-on'); });
+    }
+    function go(inp){ if (inp) { inp.focus(); inp.select && inp.select(); } }
+    function step(n){
+      if (!cur) return;
+      var r = +cur.dataset.r, c = +cur.dataset.c;
+      var nx = dir === 'a' ? at(r, c + n) : at(r + n, c);
+      if (nx) go(nx);
+    }
+    box.querySelectorAll('input').forEach(function(inp){
+      inp.addEventListener('focus', function(){
+        if (!hasRun(+inp.dataset.r, +inp.dataset.c, dir)) dir = dir === 'a' ? 'd' : 'a';
+        cur = inp; paint();
+      });
+      inp.addEventListener('mousedown', function(){
+        if (cur === inp && hasRun(+inp.dataset.r, +inp.dataset.c, dir === 'a' ? 'd' : 'a')) {
+          dir = dir === 'a' ? 'd' : 'a'; paint();
+        }
+      });
+      inp.addEventListener('input', function(){
+        var v = (inp.value || '').normalize('NFD').replace(/[^A-Za-z]/g, '').toUpperCase();
+        inp.value = v.slice(-1);
+        inp.parentNode.classList.remove('xw-bad', 'xw-ok');
+        if (inp.value) step(1);
+      });
+      inp.addEventListener('keydown', function(e){
+        var r = +inp.dataset.r, c = +inp.dataset.c;
+        if (e.key === 'Backspace' && !inp.value) { e.preventDefault(); step(-1); if (cur) { cur.value = ''; } }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); dir = 'a'; go(at(r, c + 1) || inp); paint(); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); dir = 'a'; go(at(r, c - 1) || inp); paint(); }
+        else if (e.key === 'ArrowDown') { e.preventDefault(); dir = 'd'; go(at(r + 1, c) || inp); paint(); }
+        else if (e.key === 'ArrowUp') { e.preventDefault(); dir = 'd'; go(at(r - 1, c) || inp); paint(); }
+      });
+    });
+    box.querySelectorAll('.xw-list li').forEach(function(li){
+      li.addEventListener('click', function(){ dir = li.dataset.d; go(at(+li.dataset.r, +li.dataset.c)); paint(); });
+    });
+    box.querySelectorAll('.xw-btns button').forEach(function(b){
+      b.addEventListener('click', function(){
+        Object.keys(cells).forEach(function(k){
+          var inp = cells[k], want = ans[+inp.dataset.r][+inp.dataset.c], td = inp.parentNode;
+          td.classList.remove('xw-bad', 'xw-ok');
+          if (b.dataset.act === 'reveal') { inp.value = want; td.classList.add('xw-ok'); }
+          else if (b.dataset.act === 'clear') { inp.value = ''; }
+          else if (inp.value) { td.classList.add(inp.value === want ? 'xw-ok' : 'xw-bad'); }
+        });
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
